@@ -22,6 +22,7 @@ DOMAIN-SUFFIX,v6.maodu.xyz
 # 夏天
 DOMAIN-SUFFIX,cfkk.maodu.xyz
 DOMAIN-SUFFIX,cfyd.maodu.xyz
+IP-CIDR,104.250.151.0/24,no-resolve
 # AI Coding
 # AI co-pilot
 DOMAIN-SUFFIX,realtimecopilot.cn
