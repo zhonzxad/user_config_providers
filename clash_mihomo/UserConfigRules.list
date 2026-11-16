@@ -16,6 +16,12 @@ DOMAIN-SUFFIX,goemby.entertang.work
 DOMAIN-SUFFIX,entertang.work
 DOMAIN-SUFFIX,syemby.com
 DOMAIN-SUFFIX,yd.emby.syemby.com
+# 夏天 ipv6
+DOMAIN-SUFFIX,v6.jackmy.xyz
+DOMAIN-SUFFIX,v6.maodu.xyz
+# 夏天
+DOMAIN-SUFFIX,cfkk.maodu.xyz
+DOMAIN-SUFFIX,cfyd.maodu.xyz
 # AI Coding
 # AI co-pilot
 DOMAIN-SUFFIX,realtimecopilot.cn
